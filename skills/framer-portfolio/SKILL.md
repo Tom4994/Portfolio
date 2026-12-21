@@ -26,7 +26,7 @@ Các tên file là đầu mối từ dự án. Xác nhận lại trong editor n�
 ## Ngôn ngữ hình ảnh và điều hướng
 
 - Dùng **Manrope** cho chữ chính và **Dancing Script** cho chữ nhấn ở Home, Work, About, CV và Contact. Kiểm tra font thực tế ở cả con của heading. Lớp `.serif` trên Home đang hiển thị Dancing Script. Tránh áp Fraunces hoặc Georgia lên toàn bộ site. Xử lý chữ vẽ riêng ở Graphic trong phạm vi banner đó.
-- Giữ bầu trời xanh lam chuyển sắc, mây ấm, điểm sao sáng và các góc khung của Home. Dùng nền biển sâu cho Graphic. Giữ giấy thư màu kem và mực xanh cho Contact. Tham khảo màu chữ trắng, kem nhạt, xanh phấn, xanh mực `#0B2450` và xanh nhấn `#1556BC`. Lấy mẫu theo vùng trước khi sửa.
+- Giữ bầu trời xanh lam chuyển sắc, mây ấm, điểm sao sáng và các góc khung của Home. Dùng nền biển sâu cho Graphic. Ở Contact, đặt chữ trắng trực tiếp trên nền trời và biển lúc hoàng hôn. Giữ họa tiết thư hàng không trên máy bay giấy và nút điều hướng. Tham khảo màu chữ trắng, kem nhạt, xanh phấn, xanh mực `#0B2450` và xanh nhấn `#1556BC`. Lấy mẫu theo vùng trước khi sửa.
 - Giữ wordmark **quang.anh** bên trái về Home. Đặt **Work · About · CV** ở giữa trong ba nút kính. Giữ **Let’s talk** bên phải dưới dạng tem thư màu kem có máy bay giấy. Trên desktop đã thấy thanh cao 44 px, cách trên 14 px. Nút hiện tại có nền sáng và `aria-current="page"`. Work cũng sáng khi đang ở Graphic. Đừng đổi wordmark thành QA. vì thấy ký hiệu đó trên vật phẩm minh họa.
 - Giữ thanh điều hướng dễ đọc khi cuộn trên nền sáng và tối. Tránh cộng đôi chiều cao `.aqMount` và padding trang. Đo phần hiển thị, vùng an toàn và vị trí neo trước khi điều chỉnh. Mốc tham khảo cho lề nội dung là `clamp(20px,5.1cqw,130px)`. Trên desktop, vùng My Work rộng 1200 px, card Graphic cuối Work rộng khoảng 1210 px. Kiểm tra container gần nhất khi dùng cqw.
 - Giữ tương phản, thao tác bàn phím, focus rõ, vùng bấm chính ít nhất 44 px và chế độ giảm chuyển động. Tránh thêm mũi tên trang trí. Bảo toàn nút trước/sau, liên kết và chỉ báo đang phục vụ thao tác. Không lặp nguyên navbar ở cuối trang.
@@ -38,7 +38,7 @@ Các tên file là đầu mối từ dự án. Xác nhận lại trong editor n�
 - Giữ intro có tiến trình, nút bỏ qua và trạng thái hiện nội dung sau intro. Hero **Design beyond ordinary.** có vế Design bằng chữ viết tay. Nút **Pause project reel** và **Play project reel** điều khiển reel. **View my work** nhảy đến `#qa-work`.
 - **My Work.** là carousel kéo ngang có bộ đếm, tên, Previous project, Next project và nút chọn từng dự án. Chỉ một phần thẻ được dựng đồng thời. Đếm theo nút chọn hoặc dữ liệu.
 - Thứ tự chín mục tại mốc kiểm tra là Sales Dashboard, dB Meter, Invoice Maker, Weather Forecast, Deep Sleep, Emoji Battery, ADHD Focus, Sober, AI Song. Chọn Weather Forecast phải hiện 04 / 09 rồi mở đúng case. Không đồng nhất thứ tự hai mục cuối với Work.
-- Đặt banner Graphic Design riêng dưới carousel. Một lần bấm mở thẳng `/projects/graphic-design`. **All projects** dẫn tới `/projects`. Bảo toàn `#qa-about`, chân dung, Explore my story và chân trang thư `#qa-contact`.
+- Đặt banner Graphic Design riêng dưới carousel. Một lần bấm mở thẳng `/projects/graphic-design`. **All projects** dẫn tới `/projects`. Bảo toàn `#qa-about`, chân dung, Explore my story và cảnh liên hệ toàn màn hình `#qa-contact`.
 
 **[Work](https://quanganh.framer.website/projects)**
 
@@ -79,7 +79,9 @@ Mở [Graphic Design](https://quanganh.framer.website/projects/graphic-design) t
 
 - [About](https://quanganh.framer.website/about) giữ tên, chân dung, hành trình từ in ấn đến sản phẩm, Explore my CV và Selected work. Chỉnh Portrait riêng ở About và Home. Giữ lớp `.qaCVCrop` cho ảnh lấy từ CV khi thiếu chân dung. Với ảnh riêng dùng khung tròn, cover và kiểm tra điểm lấy nét.
 - [CV](https://quanganh.framer.website/cv) giữ màn hình CRT, Previous screen, Next screen, nút Print my CV, tương tác trên máy tính và Print résumé. Khi in, vô hiệu hóa nút cho đến khi xem được tờ in. Giữ Open full CV, mở tờ in sang Drive và Back to printer. Kiểm tra animation và liên kết, tránh tạo thêm hộp preview hoặc gửi lệnh tới máy in thật.
-- [Contact](https://quanganh.framer.website/contact) và chân Home dùng thư hàng không. Giữ Let’s talk, link mailto, Copy email, Send a note, Behance và bản quyền. Lấy email từ props hiện hành, kiểm tra các đích nhất quán. Khi không chép được, cho chọn văn bản thủ công. Không gửi thư khi thử.
+- [Contact](https://quanganh.framer.website/contact) và `#qa-contact` cuối Home dùng chung `AirMail` trong `GlassNav.tsx`. Kiểm tra cả hai nơi khi sửa `airStyle`, `PaperJet` hoặc `useMailFlight`. Giữ khung góc mảnh như hero, tiêu đề **Let’s talk.** căn giữa với Manrope và Dancing Script, máy bay giấy có vệt sáng, **Send a note**, mặt trời và bóng phản chiếu. Giữ khoảng trời thoáng, tránh đặt thẻ bưu thiếp lớn sau tiêu đề.
+- Trên Home, tiêu đề là H2 dẫn tới `/contact`. Trên trang riêng, dùng H1. Bên dưới là câu gợi ý, nút email màu kem và nút **Copy email** nền tối, với Behance và bản quyền dưới khung. Lấy email từ props. Kiểm tra liên kết mailto, phản hồi sao chép và chọn thủ công khi bị chặn. Không gửi thư khi thử.
+- Cuộn hết Home trên điện thoại và kiểm tra không còn nút của About sau menu. Thử 320, 390, 820 và 1200 px, kiểm tra chữ không đè máy bay, đường bay nối đúng đuôi, badge Framer không che liên kết. Giữ hỗ trợ giảm chuyển động.
 - Không công khai design system nội bộ. Chỉ nhắc tên công ty trong lịch sử làm việc tại About. Giữ mã đăng nhập, link chỉnh sửa riêng, tài sản bảo mật và thông tin khách hàng ngoài gói chia sẻ.
 
 ## Kiểm tra và bàn giao
