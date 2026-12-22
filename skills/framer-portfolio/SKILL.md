@@ -89,7 +89,7 @@ Mở [Graphic Design](https://quanganh.framer.website/projects/graphic-design) t
 - **Lumani** có mục The agency, Partners, Rosamia, Hospitality, Food & beverage và Nightlife. Giữ bìa xanh, ánh nước, nút mở, lật trang và ảnh gốc trong sách.
 - **TOMOSIA** chỉ dùng bìa và hai trang về nghề nghiệp, giá trị của công ty trong mockup tự lật ở Print. Bấm để chạy lại, giảm chuyển động thì xem từng ảnh. Không xuất hồ sơ đầy đủ, thông tin khách hàng, trang chưa duyệt hoặc đường dẫn nguồn. Không thêm lại mục Profile trùng lặp.
 - **All Work** chia Identity gồm Sixnature, Bici Sport và DeLaSol. Social gồm Phát Linh Hotel, Bếp VIP và Mai Anh Fruits. Print gồm Sixnature booklet, Hotel flyer và Lumani Agency. Brochure khách sạn thuộc Phát Linh, trang đôi đồ bếp thuộc Bếp VIP. Kiểm tra nội dung trên ảnh khi thay đổi thứ tự.
-- `GraphicPlates.tsx` chứa ảnh riêng của Graphic. `BrandRoom`, `GalleryShot`, `imprint` và `PrintObjects` ở `Portfolio.tsx` dùng từng ảnh rời. Reel có 24 ảnh trước khi nhân bản để chạy vòng. Thử hover, mở đúng ảnh đang thấy, Back, phím mũi tên và chế độ giảm chuyển động. Tám logo ngoài hai case chính có mockup minh họa riêng, không tính trùng vào Index. Không dùng slide nguyên trang.
+- `GraphicPlates.tsx` chứa ảnh riêng của Graphic. `BrandRoom`, `GalleryShot`, `imprint` và `PrintObjects` ở `Portfolio.tsx` dùng từng ảnh rời. Reel có 25 ảnh trước khi nhân bản để chạy vòng. Thử hover, mở đúng ảnh đang thấy, Back, phím mũi tên và chế độ giảm chuyển động. Tám logo ngoài hai case chính có mockup minh họa riêng, không tính trùng vào Index. Không dùng slide nguyên trang.
 
 ## About, CV và Contact
 
