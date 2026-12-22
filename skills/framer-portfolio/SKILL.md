@@ -83,7 +83,10 @@ Mở [Graphic Design](https://quanganh.framer.website/projects/graphic-design) t
 | 02 Identity | `#art-1` · Identity Design | 10 bộ, mỗi logo có 4 mockup. Nổi bật Sixnature và Bici Sport, tiếp theo là 8 bộ khác |
 | 03 Books | `#art-0` · Book Design | Lumani, bìa xanh, mục lục, lật trang, View pages và Close book |
 | 04 Print | `#art-3` · Print Design | TOMOSIA, Sixnature booklet, Hotel flyer, Phát Linh Hotel và Bếp VIP cùng lưới, không chia tab |
-| 05 Index | `#art-4` · All Work | 9 dự án trong cùng một lưới, bỏ thanh lọc và bộ đếm tổng. Giữ liên hệ Call Me |
+| 05 Index | `#art-4` · All Work | 9 dự án trong cùng một lưới, bỏ thanh lọc và bộ đếm tổng. |
+| 06 Contact | [Get in touch](https://quanganh.framer.website/projects/graphic-design#graphic-contact) · Let’s Talk | Giữ chữ chuyển sắc, nét viết tay, chai thư dưới nước và nút Back to top. |
+
+- Ở chân trang Graphic Design, giữ `SeaContact` tách biệt với `#qa-contact` của Home. Cả chai thư và địa chỉ mở cùng một mailto lấy từ props. Thử Copy email bằng chuột và bàn phím, dán ra để đối chiếu. Khi giảm chuyển động, hiện ngay toàn bộ chữ và dừng hiệu ứng. Trên điện thoại, đặt chai giữa tiêu đề và nút email. Kiểm tra địa chỉ vừa một dòng ở khung 320 px.
 
 - **Poster TV** dùng Select cho ảnh bên cạnh và Open cho ảnh giữa. Thử Select Cherry pink, Open Cherry pink, kiểm tra `?view=mai-anh`, bấm phím phải tới Apple story và Escape trở về Graphic. Trong trình xem tác phẩm, mở hình lớn vừa khung. Giữ Back, phóng bằng cách nhấn vào ảnh, chuyển ảnh bằng nút hai bên hoặc vuốt. Bỏ thanh tiêu đề và cột mô tả. Không dò nút chỉ bằng nội dung chữ vẽ trên khung TV.
 - Lấy tỉ lệ gốc mỗi ảnh, giới hạn theo chiều rộng và chiều cao. Tránh cắt poster ngang, dọc và vuông. Giữ tâm ổn định khi đổi ảnh. Kiểm tra kéo, vuốt, cuộn dọc, chuyển vòng, bàn phím và giảm chuyển động trên đúng thành phần có hỗ trợ.
