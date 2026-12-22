@@ -79,17 +79,18 @@ Mở [Graphic Design](https://quanganh.framer.website/projects/graphic-design) t
 | Chương | Điểm nhận dạng | Cần giữ |
 | --- | --- | --- |
 | 01 Campaigns | `#art-2` · Poster Design | Mai Anh Fruits, DeLaSol, Bếp VIP, đổi nhóm và mở poster |
-| 02 Identity | `#art-1` · Identity Design | Hai bộ ứng dụng Sixnature và Bici Sport, 10 logo mở thẳng từng dự án |
+| 02 Identity | `#art-1` · Identity Design | 10 bộ, mỗi logo có 4 mockup. Nổi bật Sixnature và Bici Sport, tiếp theo là 8 bộ khác |
 | 03 Books | `#art-0` · Book Design | Lumani, bìa xanh, mục lục, lật trang, View pages và Close book |
 | 04 Print | `#art-3` · Print Design | TOMOSIA, Sixnature booklet, Hotel flyer, Phát Linh Hotel và Bếp VIP cùng lưới, không chia tab |
-| 05 Index | All Work | All 9, Identity 3, Social 3, Print 3 và liên hệ Call Me |
+| 05 Index | `#art-4` · All Work | 9 dự án trong cùng một lưới, bỏ thanh lọc và bộ đếm tổng. Giữ liên hệ Call Me |
 
 - **Poster TV** dùng Select cho ảnh bên cạnh và Open cho ảnh giữa. Thử Select Cherry pink, Open Cherry pink, kiểm tra `?view=mai-anh`, bấm phím phải tới Apple story và Escape trở về Graphic. Trong trình xem tác phẩm, mở hình lớn vừa khung. Giữ Back, phóng bằng cách nhấn vào ảnh, chuyển ảnh bằng nút hai bên hoặc vuốt. Bỏ thanh tiêu đề và cột mô tả. Không dò nút chỉ bằng nội dung chữ vẽ trên khung TV.
 - Lấy tỉ lệ gốc mỗi ảnh, giới hạn theo chiều rộng và chiều cao. Tránh cắt poster ngang, dọc và vuông. Giữ tâm ổn định khi đổi ảnh. Kiểm tra kéo, vuốt, cuộn dọc, chuyển vòng, bàn phím và giảm chuyển động trên đúng thành phần có hỗ trợ.
 - **Lumani** có mục The agency, Partners, Rosamia, Hospitality, Food & beverage và Nightlife. Giữ bìa xanh, ánh nước, nút mở, lật trang và ảnh gốc trong sách.
 - **TOMOSIA** chỉ dùng bìa và hai trang về nghề nghiệp, giá trị của công ty trong mockup tự lật ở Print. Bấm để chạy lại, giảm chuyển động thì xem từng ảnh. Không xuất hồ sơ đầy đủ, thông tin khách hàng, trang chưa duyệt hoặc đường dẫn nguồn. Không thêm lại mục Profile trùng lặp.
-- **All Work** chia Identity gồm Sixnature, Bici Sport và DeLaSol. Social gồm Phát Linh Hotel, Bếp VIP và Mai Anh Fruits. Print gồm Sixnature booklet, Hotel flyer và Lumani Agency. Brochure khách sạn thuộc Phát Linh, trang đôi đồ bếp thuộc Bếp VIP. Kiểm tra nội dung trên ảnh khi thay đổi thứ tự.
-- `GraphicPlates.tsx` chứa ảnh riêng của Graphic. `BrandRoom`, `GalleryShot`, `imprint` và `PrintObjects` ở `Portfolio.tsx` dùng từng ảnh rời. Reel có 25 ảnh trước khi nhân bản để chạy vòng. Thử hover, mở đúng ảnh đang thấy, Back, phím mũi tên và chế độ giảm chuyển động. Tám logo ngoài hai case chính có mockup minh họa riêng, không tính trùng vào Index. Không dùng slide nguyên trang.
+- **All Work** mở đúng ảnh con vừa bấm. Thử bộ đồ tennis ở `?view=bici-sport&photo=4` rồi Back về đúng vị trí. Kiểm tra Lumani cuối lưới. Identity gồm Sixnature, Bici Sport và DeLaSol. Social gồm Phát Linh Hotel, Bếp VIP và Mai Anh Fruits. Print gồm Sixnature booklet, Hotel flyer và Lumani Agency. Brochure khách sạn thuộc Phát Linh, trang đôi đồ bếp thuộc Bếp VIP. Kiểm tra nội dung trên ảnh khi thay đổi thứ tự.
+- `GraphicPlates.tsx` giữ ảnh và logo gốc. `LogoOne.tsx`, `LogoTwo.tsx` và `LogoThree.tsx` cung cấp 40 mockup minh họa cho `markProjects` trong `Portfolio.tsx`. Giữ từng ảnh riêng trong Framer. Dùng logo gốc để đối chiếu vì một số mockup lược bỏ dòng chữ phụ. Không đưa tệp nguồn hoặc tài liệu riêng lên repo công khai.
+- `BrandRoom` và `GalleryShot` mở thẳng ảnh đang hiển thị. `logo-sixnature` và `logo-bici-sport` có đường dẫn riêng để giữ nguyên dự án gốc ở All Work. Kiểm tra bốn ảnh trong `.proofTray` của mỗi bộ, phím mũi tên, phóng to, Back và chế độ giảm chuyển động. Trên điện thoại giữ dải ảnh dưới hình chính, tách khỏi Back. `PrintObjects` giữ các ứng dụng in. Reel có 25 ảnh riêng trước khi nhân bản để chạy vòng.
 
 ## About, CV và Contact
 
