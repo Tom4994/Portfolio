@@ -10,7 +10,7 @@ Trao đổi ngắn gọn bằng tiếng Việt, xưng mình–bạn. Giữ nội
 ## Bắt đầu từ phiên bản đang chạy
 
 1. Mở [Home](https://quanganh.framer.website/) và đi từ giao diện thật đến trang cần sửa. Chờ intro kết thúc hoặc dùng **Skip intro**. Quan sát cả trước và sau khi cuộn. Kiểm tra nội dung, liên kết, chữ, ảnh và trạng thái tương tác. Phân biệt site công khai, Preview, Canvas và bản nháp lưu riêng.
-2. Dùng mốc đối chiếu ngày **21/12/2026** bên dưới. Mốc desktop là 1363 × 936. Xem thêm kích thước Preview đã thử trong phần showcase. Số lượng giúp phát hiện thiếu nội dung sau khi sửa. Khi có dự án mới, kiểm đếm lại. Không cố định số lượng vào code.
+2. Dùng mốc đối chiếu ngày **22/12/2026** bên dưới. Mốc desktop là 1363 × 936. Xem thêm kích thước Preview đã thử trong phần showcase. Số lượng giúp phát hiện thiếu nội dung sau khi sửa. Khi có dự án mới, kiểm đếm lại. Không cố định số lượng vào code.
 3. Nếu chỉnh Framer, xác nhận đúng dự án, component và props theo từng breakpoint. Sao lưu mã hiện hành cùng import liên quan. Đọc lại ngay trước khi ghi, chỉ sửa vùng có liên quan. Kiểm tra CSS ghi đè, khung cha, sticky, overflow, khả năng cuộn, tài nguyên và code sau khi Framer tự định dạng.
 4. Nếu chỉ có bản chuyển tài khoản, đăng nhập bằng tài khoản được cấp quyền. Đừng xem file TSX cũ hoặc demo độc lập là bản sao của site. Khi thiếu mã, xác định đúng file trong editor trước khi thay.
 
@@ -28,7 +28,7 @@ Các tên file là đầu mối từ dự án. Xác nhận lại trong editor n�
 - Dùng **Manrope** cho chữ chính và **Dancing Script** cho chữ nhấn ở Home, Work, About, CV và Contact. Kiểm tra font thực tế ở cả con của heading. Lớp `.serif` trên Home đang hiển thị Dancing Script. Tránh áp Fraunces hoặc Georgia lên toàn bộ site. Xử lý chữ vẽ riêng ở Graphic trong phạm vi banner đó.
 - Giữ bầu trời xanh lam chuyển sắc, mây ấm, điểm sao sáng và các góc khung của Home. Dùng nền biển sâu cho Graphic. Ở Contact, đặt chữ trắng trực tiếp trên nền trời và biển lúc hoàng hôn. Giữ họa tiết thư hàng không trên máy bay giấy và nút điều hướng. Tham khảo màu chữ trắng, kem nhạt, xanh phấn, xanh mực `#0B2450` và xanh nhấn `#1556BC`. Lấy mẫu theo vùng trước khi sửa.
 - Giữ wordmark **quang.anh** bên trái về Home. Đặt **Work · About · CV** ở giữa trong ba nút kính. Giữ **Let’s talk** bên phải dưới dạng tem thư màu kem có máy bay giấy. Trên desktop đã thấy thanh cao 44 px, cách trên 14 px. Nút hiện tại có nền sáng và `aria-current="page"`. Work cũng sáng khi đang ở Graphic. Đừng đổi wordmark thành QA. vì thấy ký hiệu đó trên vật phẩm minh họa.
-- Giữ thanh điều hướng dễ đọc khi cuộn trên nền sáng và tối. Tránh cộng đôi chiều cao `.aqMount` và padding trang. Đo phần hiển thị, vùng an toàn và vị trí neo trước khi điều chỉnh. Mốc tham khảo cho lề nội dung là `clamp(20px,5.1cqw,130px)`. Trên desktop, vùng My Work rộng 1200 px, card Graphic cuối Work rộng khoảng 1210 px. Kiểm tra container gần nhất khi dùng cqw.
+- Giữ thanh điều hướng dễ đọc khi cuộn trên nền sáng và tối. Tránh cộng đôi chiều cao `.aqMount` và padding trang. Đo phần hiển thị, vùng an toàn và vị trí neo trước khi điều chỉnh. Mốc tham khảo cho lề nội dung là `clamp(20px,5.1cqw,130px)`. Trên desktop, vùng My Work rộng 1200 px, mỗi thẻ cuối Work rộng khoảng 591 px. Kiểm tra container gần nhất khi dùng cqw.
 - Giữ tương phản, thao tác bàn phím, focus rõ, vùng bấm chính ít nhất 44 px và chế độ giảm chuyển động. Tránh thêm mũi tên trang trí. Bảo toàn nút trước/sau, liên kết và chỉ báo đang phục vụ thao tác. Không lặp nguyên navbar ở cuối trang.
 
 ## Home và Work là hai bố cục khác nhau
@@ -42,9 +42,9 @@ Các tên file là đầu mối từ dự án. Xác nhận lại trong editor n�
 
 **[Work](https://quanganh.framer.website/projects)**
 
-- Đầu trang ghi **All Projects.**. Lưới có 22 thẻ gồm 18 dự án mở trình đọc, ba case riêng và một banner Graphic cuối. Hai cột ở desktop. Mỗi thẻ có hai nhãn sáng chữ tối, tên trắng góc trái dưới và gradient đủ đọc ngay khi không hover. Đồng bộ dữ liệu ảnh bìa với Home.
+- Đầu trang ghi **All Projects.**. Lưới có 22 thẻ gồm 18 dự án mở trình đọc, ba case riêng và một thẻ Graphic cuối. Hai cột ở desktop. Mỗi thẻ có hai nhãn sáng chữ tối, tên trắng góc trái dưới và gradient đủ đọc ngay khi không hover. Đồng bộ dữ liệu ảnh bìa với Home.
 - Tại mốc kiểm tra, hàng đầu gồm Sales Dashboard và dB Meter. Sau Invoice Maker, Weather Forecast, Deep Sleep, Emoji Battery và ADHD Focus là AI Song rồi Sober. Tiếp theo là Home AI, Frequency, Lullaby, Bullboard, AR Drawing, Teleprompter, AI Email Assistant, LG Remote, Tattoo AI, ASVAB, AI Calorie Tracker, Subscription Manager, Graphic Design.
-- Card thường gần 4:3. Thẻ Subscription Manager và banner Graphic phủ cả hai cột, khoảng 2,65:1 ở desktop. Khi thêm dự án, kiểm tra hàng lẻ, chuyển một cột gần ngưỡng 740 px và đưa ảnh về tỉ lệ phù hợp. So ảnh bìa với banner Home, giữ cá mập, ánh nước và biểu tượng công cụ. Kiểm tra `SilverFin` và `SurfaceLight` trong mã trước khi sửa chung.
+- Tại mốc 22/12/2026, hai thẻ cuối Subscription Manager và Graphic Design nằm cùng hàng, cùng chiều cao. Giữ khung `.mArt.qaPlansCover` để ảnh điện thoại nằm trong viền và cùng lớp chuyển màu với các thẻ khác. Tránh đặt thẻ áp chót chiếm cả hàng. Preview 1200 px cho hai thẻ 519 × 394 px, 820 px cho 351 × 267 px. Ở 390 px, hai thẻ xếp dọc, mỗi thẻ 335 × 255 px. Giữ banner Graphic toàn chiều ngang riêng ở Home.
 
 ## Showcase ưu tiên hình ảnh
 
@@ -79,16 +79,17 @@ Mở [Graphic Design](https://quanganh.framer.website/projects/graphic-design) t
 | Chương | Điểm nhận dạng | Cần giữ |
 | --- | --- | --- |
 | 01 Campaigns | `#art-2` · Poster Design | Mai Anh Fruits, DeLaSol, Bếp VIP, đổi nhóm và mở poster |
-| 02 Identity | `#art-1` · Identity Design | Sixnature, danh thiếp, biểu tượng và ứng dụng |
-| 03 Books | `#art-0` · Book Design | Lumani, bìa, mục lục, lật trang, View pages, Close book và mockup riêng tư có Replay |
-| 04 Print | `#art-3` · Print Design | Company book, Hotel flyer, Sixnature |
-| 05 Index | All Work | All 8, Identity 2, Social 3, Print 3 và liên hệ Call Me |
+| 02 Identity | `#art-1` · Identity Design | Hai bộ ứng dụng Sixnature và Bici Sport, 10 logo mở thẳng từng dự án |
+| 03 Books | `#art-0` · Book Design | Lumani, bìa xanh, mục lục, lật trang, View pages và Close book |
+| 04 Print | `#art-3` · Print Design | TOMOSIA, Sixnature booklet, Hotel flyer, Phát Linh Hotel và Bếp VIP cùng lưới, không chia tab |
+| 05 Index | All Work | All 9, Identity 3, Social 3, Print 3 và liên hệ Call Me |
 
 - **Poster TV** dùng Select cho ảnh bên cạnh và Open cho ảnh giữa. Thử Select Cherry pink, Open Cherry pink, kiểm tra `?view=mai-anh`, bấm phím phải tới Apple story và Escape trở về Graphic. Trong trình xem tác phẩm, mở hình lớn vừa khung. Giữ Back, phóng bằng cách nhấn vào ảnh, chuyển ảnh bằng nút hai bên hoặc vuốt. Bỏ thanh tiêu đề và cột mô tả. Không dò nút chỉ bằng nội dung chữ vẽ trên khung TV.
 - Lấy tỉ lệ gốc mỗi ảnh, giới hạn theo chiều rộng và chiều cao. Tránh cắt poster ngang, dọc và vuông. Giữ tâm ổn định khi đổi ảnh. Kiểm tra kéo, vuốt, cuộn dọc, chuyển vòng, bàn phím và giảm chuyển động trên đúng thành phần có hỗ trợ.
-- **Lumani** có mục The agency, Partners, Rosamia, Hospitality, Food & beverage và Nightlife. Giữ bản lật sách. Hồ sơ công ty bảo mật chỉ hiển thị mockup ẩn danh. Không nhúng tên, file gốc, URL riêng hay trang ruột kể cả dưới lớp che.
-- **All Work** chia Identity gồm Sixnature và DeLaSol. Social gồm Phát Linh Hotel, Bếp VIP và Mai Anh Fruits. Print gồm Company book, Hotel flyer và Lumani Agency. Một bộ có thể xuất hiện ở nhiều khu vực trình bày. Không đếm từng ảnh trong reel như một dự án.
-- Khi mở rộng branding, lấy từng artwork từ nguồn được phép dùng và tạo mockup theo từng thương hiệu. Giữ các dự án đang có và file gốc. Không đưa nguyên slide portfolio vào thẻ.
+- **Lumani** có mục The agency, Partners, Rosamia, Hospitality, Food & beverage và Nightlife. Giữ bìa xanh, ánh nước, nút mở, lật trang và ảnh gốc trong sách.
+- **TOMOSIA** chỉ dùng bìa và hai trang về nghề nghiệp, giá trị của công ty trong mockup tự lật ở Print. Bấm để chạy lại, giảm chuyển động thì xem từng ảnh. Không xuất hồ sơ đầy đủ, thông tin khách hàng, trang chưa duyệt hoặc đường dẫn nguồn. Không thêm lại mục Profile trùng lặp.
+- **All Work** chia Identity gồm Sixnature, Bici Sport và DeLaSol. Social gồm Phát Linh Hotel, Bếp VIP và Mai Anh Fruits. Print gồm Sixnature booklet, Hotel flyer và Lumani Agency. Brochure khách sạn thuộc Phát Linh, trang đôi đồ bếp thuộc Bếp VIP. Kiểm tra nội dung trên ảnh khi thay đổi thứ tự.
+- `GraphicPlates.tsx` chứa ảnh riêng của Graphic. `BrandRoom`, `GalleryShot`, `imprint` và `PrintObjects` ở `Portfolio.tsx` dùng từng ảnh rời. Reel có 24 ảnh trước khi nhân bản để chạy vòng. Thử hover, mở đúng ảnh đang thấy, Back, phím mũi tên và chế độ giảm chuyển động. Tám logo ngoài hai case chính có mockup minh họa riêng, không tính trùng vào Index. Không dùng slide nguyên trang.
 
 ## About, CV và Contact
 
